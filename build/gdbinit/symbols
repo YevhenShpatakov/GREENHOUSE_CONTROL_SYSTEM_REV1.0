@@ -1,0 +1,9 @@
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file C:/Espressif/frameworks/esp-idf-v5.5.1/GREENHOUSE_CONTROL_SYSTEM_REV1.0/build/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file C:/Espressif/frameworks/esp-idf-v5.5.1/GREENHOUSE_CONTROL_SYSTEM_REV1.0/build/app-template.elf
